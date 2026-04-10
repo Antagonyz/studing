@@ -60,10 +60,44 @@
 		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.1" />
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
+		<PackageReference Include="SkiaSharp.Views.Maui.Controls" Version="3.119.2" />
 		<PackageReference Include="sqlite-net-sqlcipher" Version="1.9.172" />
 	</ItemGroup>
 
 	<ItemGroup>
+	  <Compile Update="View\Labs\LabCalculationPage.xaml.cs">
+	    <DependentUpon>LabCalculationPage.xaml</DependentUpon>
+	  </Compile>
+	  <Compile Update="View\Labs\Lab1Page.xaml.cs">
+	    <DependentUpon>Lab1Page.xaml</DependentUpon>
+	  </Compile>
+	  <Compile Update="View\Labs\Lab3Page.xaml.cs">
+	    <DependentUpon>Lab3Page.xaml</DependentUpon>
+	  </Compile>
+	  <Compile Update="View\Labs\Lab4Page.xaml.cs">
+	    <DependentUpon>Lab4Page.xaml</DependentUpon>
+	  </Compile>
+	  <Compile Update="View\Labs\Lab2Page.xaml.cs">
+	    <DependentUpon>Lab2Page.xaml</DependentUpon>
+	  </Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <MauiXaml Update="View\Labs\LabCalculationPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="View\Labs\Lab3Page.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="View\Labs\Lab4Page.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="View\Labs\Lab2Page.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="View\Labs\Lab1Page.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="View\AdminPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

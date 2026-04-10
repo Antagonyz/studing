@@ -41,12 +41,20 @@ public partial class MainViewModel : ObservableObject
             // Логика перехода в зависимости от роли
             if (user.Role == "Admin")
             {
-                await Shell.Current.GoToAsync("///AdminPage");
+                 string action = await Shell.Current.DisplayActionSheet("Выберите действие", "Отмена", null, "К списку лабораторных работ", "Admin panel");
+                if (action == "Admin panel")
+                {
+                    await Shell.Current.GoToAsync("///AdminPage");
+                }
+                else if (action == "К списку лабораторных работ")
+                {
+                    await Shell.Current.GoToAsync($"///MenuPage?UserId={user.Id}");
+                }
             }
             else
             {
                 // Передаем ID пользователя на страницу студента
-                await Shell.Current.GoToAsync("///MenuPage");
+                await Shell.Current.GoToAsync($"///MenuPage?UserId={user.Id}"); 
             }
         }
         else
