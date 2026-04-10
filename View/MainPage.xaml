@@ -2,6 +2,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:viewModels="clr-namespace:studing.ViewModels"
+             Shell.NavBarIsVisible="False"
              x:Class="studing.View.MainPage">
     <VerticalStackLayout Padding="50" Spacing="10" VerticalOptions="Center">
         <Label Text="{Binding MessageOne}"/>

@@ -3,6 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:viewModels="clr-namespace:studing.ViewModels"
              x:Class="studing.View.AdminPage"
+             Shell.NavBarIsVisible="False"
              Title="AdminPage">
     <Grid RowDefinitions="Auto, *">
 
